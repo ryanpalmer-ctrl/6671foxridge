@@ -44,7 +44,7 @@ section p.note{color:var(--mute);font-size:14px;margin-bottom:22px}
 .timeline li{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px}
 .timeline li b{font-family:var(--cond);letter-spacing:.04em;color:var(--mute);font-weight:500;font-size:13px;text-transform:uppercase}
 
-.market{display:grid;grid-template-columns:1.1fr 1fr;gap:40px}
+.market{display:grid;grid-template-columns:1fr;gap:40px;max-width:720px}
 @media(max-width:800px){.market{grid-template-columns:1fr}}
 .market .card{background:var(--stone);padding:22px 24px}
 .market .card b{font-family:var(--serif);font-size:24px;display:block}
@@ -106,7 +106,7 @@ footer b{color:var(--ink)}
 
 <section>
   <h2>Market this week</h2>
-  <p class="note">Canopy MLS, pulled Dec 11. Closed comps are weighted by distance, size and time.</p>
+  <p class="note">Canopy MLS, pulled Dec 11.</p>
   <div class="market">
     <div>
       <div class="compline"><span><b>Active competition ≤1 mi</b></span></div>
@@ -115,11 +115,6 @@ footer b{color:var(--ink)}
       <div class="compline">6722 Fox Ridge Cir #56 <span class="mute">$955K · 140 DOM</span></div>
       <div class="compline">6761 Fox Ridge Cir <span class="mute">$800K · 57 DOM</span></div>
       <div class="compline">160 Arrow Point Ln <span class="mute">$645K · 157 DOM</span></div>
-    </div>
-    <div class="card">
-      <span class="eyebrow">Estimated value</span>
-      <b>$746K–$773K</b>
-      <div style="margin-top:10px;font-size:13.5px;color:var(--mute)">Weighted/time-adjusted on 6 closed comps vs. raw $/sf today. List price sits above this band — consistent with the home's finish level and lot; worth a look if showing activity stays light past 30 days.</div>
     </div>
   </div>
 </section>
