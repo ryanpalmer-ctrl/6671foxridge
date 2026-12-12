@@ -30,7 +30,7 @@ header .meta{text-align:right;font-family:var(--cond);letter-spacing:.08em;text-
 header .meta b{display:block;color:var(--ink);font-family:var(--sans);font-weight:400;font-size:13px;letter-spacing:0;text-transform:none;margin-bottom:4px}
 
 .stats{background:var(--ink);color:#fff}
-.stats .grid{display:grid;grid-template-columns:repeat(4,1fr);border-left:1px solid rgba(255,255,255,.14)}
+.stats .grid{display:grid;grid-template-columns:repeat(5,1fr);border-left:1px solid rgba(255,255,255,.14)}
 .stat{padding:28px 20px;border-right:1px solid rgba(255,255,255,.14)}
 .stat b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(28px,3.6vw,44px);line-height:1}
 .stat span{display:block;margin-top:8px;font-family:var(--cond);letter-spacing:.06em;text-transform:uppercase;font-size:11.5px;opacity:.68}
@@ -62,6 +62,26 @@ section p.note{color:var(--mute);font-size:14px;margin-bottom:22px}
 .flag{background:#FCECE9;border:1px solid var(--red);padding:16px 18px;font-size:14px;margin-top:18px}
 .flag b{color:var(--red);font-family:var(--cond);letter-spacing:.06em;text-transform:uppercase;font-size:12px;display:block;margin-bottom:6px}
 
+.showings{list-style:none;border-top:1px solid var(--line)}
+.showings li{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.showings li b{font-family:var(--cond);letter-spacing:.04em;font-weight:500;font-size:13px;text-transform:uppercase}
+.showings li .when{color:var(--mute);font-size:12.5px;display:block;margin-top:2px}
+.fb dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px}
+.fb dt{color:var(--mute)}
+.tag{display:inline-block;font-family:var(--cond);letter-spacing:.08em;text-transform:uppercase;font-size:11.5px;padding:3px 8px;border:1px solid var(--line);color:var(--mute)}
+.tag.got{border-color:var(--ink);color:var(--ink)}
+.minor{color:var(--mute);font-size:13.5px;margin-top:16px}
+.bands{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.bands th{font-family:var(--cond);font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:11.5px;color:var(--mute);text-align:right;padding:8px 6px;border-bottom:1px solid var(--line)}
+.bands th:first-child,.bands td:first-child{text-align:left}
+.bands td{text-align:right;padding:9px 6px;border-bottom:1px solid var(--line)}
+.bands tr.you td{background:var(--stone);font-weight:400}
+.compare{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:22px 0 26px;max-width:720px}
+.compare div{background:var(--stone);padding:18px 20px}
+.compare b{font-family:var(--serif);font-weight:300;font-size:32px;display:block;line-height:1}
+.compare span{display:block;margin-top:8px;font-size:13px;color:var(--mute)}
+@media(max-width:700px){.showings li{grid-template-columns:1fr;gap:6px}.compare{grid-template-columns:1fr}}
+
 footer{padding:30px var(--gut);font-size:12px;color:var(--mute)}
 footer b{color:var(--ink)}
 </style>
@@ -85,6 +105,7 @@ footer b{color:var(--ink)}
   <div class="wrap grid">
     <div class="stat"><b>14</b><span>Days on market</span></div>
     <div class="stat"><b>$850K</b><span>List price · no reductions</span></div>
+    <div class="stat"><b>5</b><span>Private showings</span></div>
     <div class="stat"><b>3</b><span>Open houses hosted</span></div>
     <div class="stat"><b>4+</b><span>Buyer document packages sent</span></div>
   </div>
@@ -102,6 +123,40 @@ footer b{color:var(--ink)}
     <li><b>Dec 4</b> Featured in a Lake Norman buyer's agent's own buyer email (Lisa Sharp, Nest Realty)</li>
     <li><b>Dec 5</b> Open house hosted by Landon, 11:30–1:30</li>
   </ul>
+</section>
+
+<section>
+  <h2>Showings &amp; feedback</h2>
+  <p class="note">Every private showing booked through ShowingTime since we went live. We ask each buyer's agent for feedback after every showing. Under a week old, it's still pending; after that, it's marked as none given.</p>
+  <ul class="showings">
+    <li><div><b>Tue, Dec 8</b><span class="when">12:30 – 1:15 PM</span></div><div class="fb"><span class="tag">Feedback pending</span></div></li>
+    <li><div><b>Sat, Dec 5</b><span class="when">1:30 – 3:00 PM</span></div><div class="fb"><span class="tag">Feedback pending</span></div></li>
+    <li><div><b>Thu, Dec 3</b><span class="when">10:00 – 10:45 AM</span></div><div class="fb"><span class="tag got">Feedback received</span>
+      <dl style="margin-top:10px"><dt>Buyer interest</dt><dd>Somewhat interested</dd><dt>Showing experience</dt><dd>Excellent</dd><dt>Rating of the home</dt><dd>5 of 5</dd><dt>Comments</dt><dd>None written</dd></dl></div></li>
+    <li><div><b>Wed, Dec 2</b><span class="when">5:00 – 5:30 PM</span></div><div class="fb"><span class="tag">No feedback given</span></div></li>
+    <li><div><b>Sun, Nov 29</b><span class="when">2:00 – 2:40 PM</span></div><div class="fb"><span class="tag">No feedback given</span></div></li>
+  </ul>
+  <p class="minor">Also requested but not held: two showings canceled by the buyer's side (Nov 23, Nov 25), and one Dec 6 request we moved because the house wasn't available that day.</p>
+</section>
+
+<section>
+  <h2>Buyer traffic at your price</h2>
+  <p class="note">All showings booked through ShowingTime in zip 28036, every brokerage, Sep 12 – Dec 11 (last 90 days).</p>
+  <div class="compare">
+    <div><b>5.45</b><span>Average showings per listing, $800K–$899K, last 90 days</span></div>
+    <div><b>5</b><span>Showings at 6671 Fox Ridge, first 3 weeks live</span></div>
+  </div>
+  <table class="bands">
+    <tr><th>Price range</th><th>Showings</th><th>Per week</th><th>Per listing</th></tr>
+    <tr><td>$500K – $599K</td><td>156</td><td>12.0</td><td>7.80</td></tr>
+    <tr><td>$600K – $699K</td><td>80</td><td>6.2</td><td>5.71</td></tr>
+    <tr><td>$700K – $799K</td><td>81</td><td>6.2</td><td>8.10</td></tr>
+    <tr class="you"><td>$800K – $899K · your range</td><td>60</td><td>4.6</td><td>5.45</td></tr>
+    <tr><td>$900K – $999K</td><td>26</td><td>2.0</td><td>3.71</td></tr>
+    <tr><td>$1.0M – $1.1M</td><td>65</td><td>5.0</td><td>13.00</td></tr>
+    <tr><td>$1.1M – $1.2M</td><td>47</td><td>3.6</td><td>7.83</td></tr>
+  </table>
+  <p class="minor">ShowingTime counts only showings booked through it, so real totals run a little higher. Updated weekly.</p>
 </section>
 
 <section>
